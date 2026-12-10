@@ -1,16 +1,12 @@
 
 # 1. Import os module
 import os
-
 # 2. Import load_dotenv
 from dotenv import load_dotenv
-
 # 3. Import Gemini SDK
 from google import genai
-
 # 4. Load environment variables from .env
 load_dotenv()
-
 # 5. Initialize Gemini client
 client = genai.Client(
     api_key=os.getenv("GEMINI_API_KEY")
