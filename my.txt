@@ -1,1 +1,1 @@
-write hellow ms py code only don't add any other text even don't add ```python ``` type code
+write Hello amma py code only don't add any other text even don't add ```python ``` type code

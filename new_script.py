@@ -1,1 +1,1 @@
-print("hellow ms")
+print("Hello amma")
