@@ -1,1 +1,1 @@
-write Hello amma py code only don't add any other text even don't add ```python ``` type code
+write snake game(with no import function and no need for pip install working in loop when game over ) py code only don't add any other text even don't add ```python ``` type code
