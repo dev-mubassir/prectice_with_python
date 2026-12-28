@@ -12,7 +12,7 @@ client = genai.Client(
     api_key=os.getenv("GEMINI_API_KEY")
 )
 
-# 6. Create reusable function
+# 6. Create reusable function for sending prompts to Gemini
 def get_llm_response(prompt):
 
     # 7. Send prompt to Gemini
