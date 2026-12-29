@@ -1,4 +1,5 @@
 import csv
+from helperai import get_llm_response
 
 f = open('siffty_users.csv', 'r')
 reader = csv.DictReader(f)
@@ -7,13 +8,6 @@ for row in reader:
     # print(row)
     list.append(row)
 f.close()
-
-# print(list[2])
-list_filtered = []
-for tell in list:
-    if tell["Name"] == "Mubassir Shah":
-        list_filtered.append(tell)
-    else: 
-            print("not found")
-
-print(tell)
+prompt = f"""{list} check the following list of users and return it with only name, email, and phone number in a csv format"""
+l2 = get_llm_response(prompt)
+print(l2)
