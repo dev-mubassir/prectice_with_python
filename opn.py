@@ -1,13 +1,18 @@
-import csv
-from helperai import get_llm_response
+# 1. Define the class (the blueprint)
+class Dog:
+    # Initializer method to set up attributes
+    def __init__(self, name, breed):
+        self.name = name    # Attribute
+        self.breed = breed  # Attribute
 
-f = open('siffty_users.csv', 'r')
-reader = csv.DictReader(f)
-list = []
-for row in reader:
-    # print(row)
-    list.append(row)
-f.close()
-prompt = f"""{list} check the following list of users and return it with only name, email, and phone number in a csv format"""
-l2 = get_llm_response(prompt)
-print(l2)
+    # Method (an action the object can perform)
+    def bark(self):
+        return f"{self.name} says woof!"
+
+# 2. Create objects (instances) from the class
+dog1 = Dog("Buddy", "Golden Retriever")
+dog2 = Dog("Max", "Beagle")
+
+# 3. Access attributes and call methods
+print(dog1.name)    # Output: Buddy
+print(dog2.breed)  # Output: Max says woof!
