@@ -17,7 +17,6 @@ CONTENT
 - Supporting line: "Press the button when you need a little encouragement."
 - Button: "Show my message"
 - On click, open a custom popup using the <dialog> element with the text "You are awesome, bro" and a "Close" button.
-
 COLOUR PALETTE (use only these)
 - Background: #F3F5F4
 - Popup surface: #FFFFFF
